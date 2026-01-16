@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Bayu Pamungkas - Teknik Industri</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        body { font-family: 'Arial', sans-serif; background-color: #f8f9fa; }
+        .hero { background: linear-gradient(135deg, #007bff, #0056b3); color: white; padding: 100px 0; text-align: center; }
+        .hero img { border-radius: 50%; width: 150px; height: 150px; object-fit: cover; }
+        .section { padding: 60px 0; }
+        .card { border: none; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+        .chart-container { max-width: 400px; margin: 0 auto; }
+        footer { background-color: #343a40; color: white; padding: 20px 0; text-align: center; }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#"><i class="fas fa-cogs"></i> Bayu Pamungkas</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <img src="https://via.placeholder.com/150x150?text=Your+Photo" alt="Bayu Pamungkas">
+            <h1>Bayu Pamungkas</h1>
+            <p>Teknik Industri Enthusiast | Optimasi Produksi & Quality Control</p>
+            <a href="#contact" class="btn btn-light btn-lg">Hubungi Saya</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section bg-white">
+        <div class="container">
+            <h2 class="text-center mb-4">Tentang Saya</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <p>Sarjana Teknik Industri dengan passion untuk mengoptimalkan proses produksi. Pengalaman di perkebunan dan sepatu membuat saya ahli dalam quality control dan efisiensi operasional.</p>
+                </div>
+                <div class="col-md-6">
+                    <img src="https://via.placeholder.com/400x300?text=Industry+Graphic" alt="Grafik Industri" class="img-fluid">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4">Pengalaman Kerja</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="card mb-4">
+                        <div class="card-body">
+                            <h5>PT Perkebunan Nusantara IV</h5>
+                            <p>Staf Administrasi & Asisten Pengolahan Produksi (Agustus 2024 – November 2024)</p>
+                            <p>Meningkatkan efisiensi produksi dan mengurangi risiko K3.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card mb-4">
+                        <div class="card-body">
+                            <h5>CV Sepatu Herdianto</h5>
+                            <p>Staff Quality Control (Mei 2023 – Juli 2023)</p>
+                            <p>Mengurangi cacat produk hingga 25%.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Grafik Pencapaian -->
+            <div class="chart-container">
+                <canvas id="achievementChart"></canvas>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section bg-white">
+        <div class="container">
+            <h2 class="text-center mb-4">Keterampilan</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card text-center">
+                        <div class="card-body">
+                            <i class="fas fa-chart-line fa-3x text-primary"></i>
+                            <h5>Excel & Data Analysis</h5>
+                            <p>Analisis data untuk optimasi biaya.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card text-center">
+                        <div class="card-body">
+                            <i class="fas fa-cogs fa-3x text-primary"></i>
+                            <h5>Quality Control</h5>
+                            <p>Mengurangi cacat produk.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card text-center">
+                        <div class="card-body">
+                            <i class="fas fa-users fa-3x text-primary"></i>
+                            <h5>Team Collaboration</h5>
+                            <p>Kerja sama tim untuk efisiensi.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section class="section bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4">Sertifikat</h2>
+            <div class="row">
+                <div class="col-md-3"><img src="https://via.placeholder.com/200x150?text=ISO+Cert" alt="ISO Cert" class="img-fluid"></div>
+                <div class="col-md-3"><img src="https://via.placeholder.com/200x150?text=Excel+Cert" alt="Excel Cert" class="img-fluid"></div>
+                <div class="col-md-3"><img src="https://via.placeholder.com/200x150?text=Welding+Cert" alt="Welding Cert" class="img-fluid"></div>
+                <div class="col-md-3"><img src="https://via.placeholder.com/200x150?text=Supply+Chain" alt="Supply Chain Cert" class="img-fluid"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section bg-white">
+        <div class="container">
+            <h2 class="text-center mb-4">Kontak</h2>
+            <p class="text-center">Email: bayusukmakas47@gmail.com | Phone: +62 896-0127-6808 | Location: Bogor, Indonesia</p>
+            <div class="text-center">
+                <a href="#" class="btn btn-primary"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                <a href="#" class="btn btn-secondary"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2023 Bayu Pamungkas. Dibuat dengan semangat teknik industri.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Grafik Pencapaian
+        const ctx = document.getElementById('achievementChart').getContext('2d');
+        new Chart(ctx, {
+            type: 'bar',
+            data: {
+                labels: ['Pengurangan Cacat', 'Efisiensi K3', 'Produktivitas'],
+                datasets: [{
+                    label: 'Persentase Peningkatan',
+                    data: [25, 20, 15],
+                    backgroundColor: ['#007bff', '#28a745', '#ffc107']
+                }]
+            }
+        });
+    </script>
+</body>
+</html>
